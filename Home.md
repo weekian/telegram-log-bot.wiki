@@ -1,3 +1,5 @@
 Welcome to the telegram-log-bot wiki!
 
 This page lists all the stories for this project
+
+* [As a user, I want to see all the bot's commands and a brief description of what each command does so that I can easily familiarise with it](https://github.com/weekian/telegram-log-bot/wiki/As-a-user,-I-want-to-see-all-the-bot's-commands-and-a-brief-description-of-what-each-command-does-so-that-I-can-easily-familiarise-with-it)
