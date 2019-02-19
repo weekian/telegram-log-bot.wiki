@@ -1,0 +1,2 @@
+# Acceptance Criteria
+* Given that I am in a group chat with the bot added in, when I select the command /leaderboard, I will see a list of members in the chat and the number of missed daily sessions, order by most number of missed sessions at the top
